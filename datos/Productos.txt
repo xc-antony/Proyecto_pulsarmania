@@ -1,0 +1,50 @@
+CAS-001|Casco integral MDS M01 negro|Cascos|MDS|Universal|unidad|95.0|139.0|125.0|14|2|A1|Distribuidora Andina
+CAS-002|Casco integral MDS M01 rojo|Cascos|MDS|Universal|unidad|95.0|139.0|125.0|9|2|A1|Distribuidora Andina
+CAS-003|Casco abatible Hro 3310|Cascos|Hro|Universal|unidad|160.0|229.0|210.0|6|2|A1|Moto Import SAC
+CAS-004|Casco cross Ich 501 azul|Cascos|Ich|Universal|unidad|110.0|159.0|145.0|5|2|A2|Moto Import SAC
+CAS-005|Casco integral Kyt TT-Course|Cascos|Kyt|Universal|unidad|290.0|399.0|370.0|3|2|A2|Moto Import SAC
+CAS-006|Casco jet abierto Hro 2200|Cascos|Hro|Universal|unidad|70.0|109.0|95.0|12|2|A2|Distribuidora Andina
+CAS-007|Casco integral Ich 501 negro mate|Cascos|Ich|Universal|unidad|105.0|155.0|140.0|8|2|A1|Moto Import SAC
+CAS-008|Casco modular Hro 5600|Cascos|Hro|Universal|unidad|185.0|265.0|245.0|2|2|A2|Moto Import SAC
+GUA-001|Guantes de cuero talla M|Protección|Pro-Rider|Universal|par|28.0|49.0|42.0|10|2|B1|Pro Safety Perú
+GUA-002|Guantes de cuero talla L|Protección|Pro-Rider|Universal|par|28.0|49.0|42.0|8|2|B1|Pro Safety Perú
+GUA-003|Guantes cross con protección|Protección|Fox-Go|Universal|par|35.0|59.0|52.0|6|2|B1|Pro Safety Perú
+CHA-001|Chaqueta con protecciones talla L|Protección|Pro-Rider|Universal|unidad|150.0|229.0|205.0|4|2|B2|Pro Safety Perú
+CHA-002|Chaqueta con protecciones talla XL|Protección|Pro-Rider|Universal|unidad|150.0|229.0|205.0|3|2|B2|Pro Safety Perú
+CHA-003|Poncho impermeable moto|Protección|Rain-X|Universal|unidad|18.0|32.0|28.0|20|2|B2|Pro Safety Perú
+RDQ-001|Rodilleras articuladas|Protección|Pro-Rider|Universal|par|32.0|55.0|48.0|9|2|B3|Pro Safety Perú
+COD-001|Coderas articuladas|Protección|Pro-Rider|Universal|par|30.0|52.0|45.0|7|2|B3|Pro Safety Perú
+BOT-001|Botas touring impermeables|Protección|Pro-Rider|Universal|par|120.0|189.0|170.0|4|2|B3|Pro Safety Perú
+ESP-001|Protector de espalda|Protección|Pro-Rider|Universal|unidad|55.0|89.0|80.0|5|2|B3|Pro Safety Perú
+ESP-002|Espejo retrovisor Pulsar NS200 (par)|Accesorios|Genérico|Bajaj Pulsar NS200|par|22.0|39.0|33.0|15|2|C1|Moto Import SAC
+ESP-003|Espejo retrovisor Pulsar 180 (par)|Accesorios|Genérico|Bajaj Pulsar 180|par|20.0|35.0|30.0|12|2|C1|Moto Import SAC
+ESP-004|Espejo retrovisor universal (par)|Accesorios|Genérico|Universal|par|15.0|28.0|23.0|18|2|C1|Moto Import SAC
+MAN-001|Manubrio aluminio 22mm|Accesorios|Genérico|Universal|unidad|35.0|59.0|52.0|6|2|C2|Moto Import SAC
+PUN-001|Puños de goma antideslizantes (par)|Accesorios|Genérico|Universal|par|9.0|18.0|15.0|25|2|C2|Moto Import SAC
+PUN-002|Cubre manubrio térmico (par)|Accesorios|Genérico|Universal|par|24.0|42.0|36.0|8|2|C2|Moto Import SAC
+SOP-001|Soporte de celular con cargador USB|Accesorios|Tech-Moto|Universal|unidad|25.0|45.0|39.0|16|2|C3|Tech Import
+SOP-002|Soporte de celular antivibración|Accesorios|Tech-Moto|Universal|unidad|32.0|55.0|48.0|7|2|C3|Tech Import
+CAR-001|Cargador USB doble para moto|Accesorios|Tech-Moto|Universal|unidad|14.0|25.0|21.0|22|2|C3|Tech Import
+ALF-001|Alforjas laterales impermeables|Accesorios|Givi-Go|Universal|juego|75.0|125.0|110.0|4|2|D1|Moto Import SAC
+BAU-001|Baúl trasero 32 litros|Accesorios|Givi-Go|Universal|unidad|110.0|179.0|160.0|3|2|D1|Moto Import SAC
+PAR-001|Parrilla trasera Pulsar NS200|Accesorios|Genérico|Bajaj Pulsar NS200|unidad|48.0|79.0|70.0|5|2|D1|Moto Import SAC
+PRO-001|Protector de motor Pulsar NS200|Accesorios|Genérico|Bajaj Pulsar NS200|unidad|65.0|105.0|95.0|4|2|D2|Moto Import SAC
+PRO-002|Protector de manos (cubremanos)|Accesorios|Genérico|Universal|par|28.0|48.0|42.0|9|2|D2|Moto Import SAC
+PRO-003|Slider antiderrame (par)|Accesorios|Genérico|Universal|par|20.0|35.0|30.0|10|2|D2|Moto Import SAC
+CAN-001|Candado de disco con alarma|Accesorios|Seg-Moto|Universal|unidad|30.0|52.0|46.0|11|2|D3|Tech Import
+CAN-002|Cadena antirrobo 1.2 m|Accesorios|Seg-Moto|Universal|unidad|26.0|45.0|39.0|9|2|D3|Tech Import
+CUB-001|Funda cubre moto talla M|Accesorios|Seg-Moto|Universal|unidad|20.0|35.0|30.0|14|2|D3|Tech Import
+LUZ-001|Faro LED universal 12V|Accesorios|Lumen|Universal|unidad|28.0|49.0|42.0|10|2|E1|Tech Import
+LUZ-002|Luz direccional LED (par)|Accesorios|Lumen|Universal|par|16.0|29.0|24.0|15|2|E1|Tech Import
+LUZ-003|Luz stop LED Pulsar|Accesorios|Lumen|Bajaj Pulsar 180/200|unidad|14.0|25.0|21.0|12|2|E1|Tech Import
+ESC-001|Stickers reflectivos para casco (set)|Accesorios|Reflex|Universal|juego|5.0|12.0|9.0|30|2|E2|Tech Import
+ESC-002|Visera antiempañante universal|Accesorios|Reflex|Universal|unidad|12.0|22.0|18.0|13|2|E2|Moto Import SAC
+ESC-003|Gafas de moto polarizadas|Accesorios|Reflex|Universal|unidad|18.0|32.0|28.0|17|2|E2|Moto Import SAC
+BAL-001|Balaclava / pasamontañas|Protección|Pro-Rider|Universal|unidad|8.0|15.0|12.0|28|2|B4|Pro Safety Perú
+BAL-002|Buff cuello térmico|Protección|Pro-Rider|Universal|unidad|6.0|12.0|9.0|32|2|B4|Pro Safety Perú
+ACE-001|Aceite motor 20W-50 mineral|Lubricantes|Mobil|Universal|litro|18.0|28.0|25.0|40.0|2|F1|Lubricantes Norte
+ACE-002|Aceite motor 10W-40 semisintético|Lubricantes|Castrol|Universal|litro|26.0|39.0|35.0|36.0|2|F1|Lubricantes Norte
+ACE-003|Aceite motor 10W-40 sintético|Lubricantes|Motul|Universal|litro|42.0|62.0|56.0|24.0|2|F1|Lubricantes Norte
+ACE-004|Aceite de horquilla 10W|Lubricantes|Motul|Universal|litro|32.0|48.0|43.0|12.0|2|F1|Lubricantes Norte
+LUB-001|Lubricante de cadena en spray|Lubricantes|Motul|Universal|unidad|18.0|32.0|28.0|15|2|F2|Lubricantes Norte
+LUB-002|Limpiador de cadena en spray|Lubricantes|Motul|Universal|unidad|16.0|29.0|25.0|0|2|F2|Lubricantes Norte

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+datos/*.db
+datos/*.db-journal
+datos/*.tmp
+exportaciones/
